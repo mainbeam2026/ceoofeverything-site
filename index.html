@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CEO of Everything — Every hat. Every change. Smart moves.</title>
-<meta name="description" content="A platform for SMB owners, hosted by Humera Malik.">
+<title>CEO of Everything — Every hat. Every call.</title>
+<meta name="description" content="For SMB owners, by owners. Real answers, all in one place. Hosted by Humera Malik.">
 <meta property="og:title" content="CEO of Everything">
 <meta property="og:description" content="SMBs run about half of the North American economy and get almost none of the airtime. CEO of Everything gives them a platform.">
 <meta property="og:image" content="https://ceoofeverything.media/og-cover.jpg">
@@ -23,8 +23,8 @@
       "name": "CEO of Everything",
       "url": "https://ceoofeverything.media/",
       "logo": "https://ceoofeverything.media/favicon.svg",
-      "slogan": "Every hat. Every change. Smart moves.",
-      "description": "A platform for SMB owners, covering technology and AI, money and growth, people, and succession and exit.",
+      "slogan": "Every hat. Every call.",
+      "description": "A platform for SMB owners, covering technology and AI, money and growth, marketing, people, and succession and exit.",
       "founder": {"@id": "https://ceoofeverything.media/#host"}
     },
     {
@@ -114,7 +114,10 @@
   .host a{color:#fff}
 
   /* cover */
-  .grid-cover{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .grid-cover{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  .sec-h{font-size:26px;margin:0 0 10px}
+  .sec-p{margin:0 0 20px;color:var(--muted)}
+  .host-photo{width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid var(--orange);margin-bottom:16px;display:block}
   .card{background:var(--mist);border-radius:6px;padding:18px}
   .card h3{font-size:16px;display:flex;gap:8px;align-items:center;margin-bottom:6px}
   .card svg{width:18px;height:18px;stroke:var(--orange);flex:none}
@@ -144,6 +147,7 @@
   footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   footer b{color:#fff}
 
+  @media (max-width:1060px){.grid-cover{grid-template-columns:repeat(3,1fr)}}
   @media (max-width:860px){
     nav .links a:not(.btn){display:none}
     .hero .wrap{grid-template-columns:1fr;padding-top:40px;padding-bottom:40px;min-height:0}
@@ -184,9 +188,9 @@
   <div class="wrap">
     <div>
       <h1><svg><use href="#hat"/></svg>CEO of Everything</h1>
-      <p class="tag">Every hat. Every change. Smart moves.</p>
-      <p class="lead">You run everything. You shouldn't have to figure it all out alone.</p>
-      <p class="sub">A platform for SMB owners, hosted by Humera Malik.</p>
+      <p class="tag">Every hat. Every call.</p>
+      <p class="lead">You run everything. You shouldn't have to do it alone.</p>
+      <p class="sub">For SMB owners, by owners. Real answers, all in one place.<br>Hosted by Humera Malik.</p>
       <div class="ctas">
         <a class="btn" href="https://tally.so/r/xVd889" target="_blank" rel="noopener">Apply to be a guest</a>
         <a class="btn ghost" href="#where">Follow the platform</a>
@@ -206,13 +210,14 @@
         of the economy
       </div>
     </div>
-    <p>Wall Street has its networks. Silicon Valley has its tech bros. The owner of a $20M distribution company, a dental group or an HVAC business wears every hat: CEO, CFO, head of HR and head of tech. Yet there is no platform built for them. CEO of Everything gives them one.</p>
+    <p>Wall Street has its networks. Silicon Valley has its tech bros. The owner of a $20M distribution company, a dental group or an HVAC business wears every hat: CEO, CFO, head of HR, head of marketing and head of IT. Yet there is no platform built for them. CEO of Everything gives them one.</p>
   </div>
 </section>
 
 <section id="room" style="padding-top:0">
   <div class="wrap">
     <div class="kicker">Who's in the room</div>
+    <h2 class="sec-h">Where the people who sign the cheques talk shop.</h2>
     <div class="strip" role="img" aria-label="Three business owners: a baker, a warehouse operator and a tradesperson"></div>
     <div class="three">
       <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><p>Every guest is a decision-maker: owners and operators of $5M+ independent and family-owned businesses.</p></div>
@@ -237,6 +242,7 @@
   <div class="wrap">
     <div class="host">
       <div>
+        <img class="host-photo" src="host-humera.jpg" alt="Humera Malik, host of CEO of Everything">
         <div class="kicker">The host</div>
         <h2>Humera Malik</h2>
         <p class="role">Founder, Canvass AI</p>
@@ -249,9 +255,12 @@
 <section id="cover" style="padding-top:0">
   <div class="wrap">
     <div class="kicker">What we cover</div>
+    <h2 class="sec-h">Every hat. Every decision. But no playbook.</h2>
+    <p class="sec-p">We'll cover all aspects of owning and running an SMB, including:</p>
     <div class="grid-cover">
       <div class="card"><h3><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><rect x="7" y="7" width="10" height="10" rx="1"/><path d="M10 2v5M14 2v5M10 17v5M14 17v5M2 10h5M2 14h5M17 10h5M17 14h5"/></svg>Technology and AI</h3><p>What's actually working in traditional businesses, and what isn't</p></div>
       <div class="card"><h3><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 17 9 11l4 4 8-8M15 7h6v6"/></svg>Money and growth</h3><p>Financing, pricing, cash and expansion</p></div>
+      <div class="card"><h3><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1ZM15 9a3 3 0 0 1 0 6M18 6a7 7 0 0 1 0 12"/></svg>Marketing</h3><p>Winning customers, building a brand and growing demand</p></div>
       <div class="card"><h3><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2.5.6 4 2.8 4 6"/></svg>People</h3><p>Hiring, retention and building a team that can run without the owner</p></div>
       <div class="card"><h3><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="8" cy="15" r="4"/><path d="M11 12 20 3M17 6l3 3M14 9l2 2"/></svg>Succession and exit</h3><p>What happens next to the business you built</p></div>
     </div>
@@ -273,11 +282,8 @@
     </div>
     <div>
       <div class="kicker">The podcast</div>
-      <ul class="bul">
-        <li><b>Season one:</b> AI and the disruption hitting traditional businesses.</li>
-        <li><b>Beyond:</b> new seasons as new pressures hit owners.</li>
-        <li><b>Where we are:</b> season one is in production, with guests from both sides of the border.</li>
-      </ul>
+      <p>Season one is coming in Q1 2027. Subscribe now to be notified when the first episode is launched.</p>
+      <a class="btn" href="https://tally.so/r/0VM5q0" target="_blank" rel="noopener">Notify me</a>
     </div>
   </div>
 </section>
@@ -287,7 +293,8 @@
     <div class="apply">
       <div class="inner">
         <div class="kicker" style="color:#fff">Season one guests</div>
-        <h2>Own or run a $5M+ business? Take the seat.</h2>
+        <h2>Owners, talking to owners.</h2>
+        <p style="font:700 20px Arial,sans-serif;color:#fff;margin-bottom:12px">Own or run a $5M+ business? Take the seat.</p>
         <p>We're booking owners and operators from Canada and the US, plus the lenders, advisors and policymakers around them.</p>
         <ul>
           <li>Your story, your call, in your words</li>
