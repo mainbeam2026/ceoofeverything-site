@@ -77,16 +77,16 @@
 
   /* hero */
   .hero{background:var(--ink);color:#fff;padding:0;overflow:hidden}
-  .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;min-height:460px}
-  .hero h1{color:#fff;font-size:clamp(40px,6vw,64px);display:flex;align-items:center;gap:14px}
+  .hero .wrap{display:grid;grid-template-columns:1.3fr .7fr;align-items:center;min-height:380px}
+  .hero h1{color:#fff;font-size:clamp(32px,4.2vw,46px);line-height:1.15;max-width:640px;margin:0}
   .hero h1 svg{width:clamp(44px,6vw,64px);height:auto;flex:none}
-  .tag{color:var(--orange);font-style:italic;font-size:22px;margin:10px 0 22px}
-  .hero .wrap>div:first-child{padding:44px 0}
+  .tag{color:var(--orange);font-style:italic;font-size:22px;margin:0 0 12px}
+  .hero .wrap>div:first-child{padding:40px 0}
   .hero h1 img{margin-bottom:6px}
   .hero .lead{font:700 24px Arial,sans-serif;max-width:560px}
   .hero .sub{color:#c3cbd2;margin:12px 0 28px;max-width:540px}
   .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;padding-bottom:8px}
-  .hero-img{height:100%;min-height:460px;background:url(hero-hats.jpg) center/cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
+  .hero-img{height:100%;min-height:380px;background:url(hero-hats.jpg) center/cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
 
   /* why */
   .callout{background:var(--mist);border-left:4px solid var(--orange);padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:24px}
@@ -155,7 +155,7 @@
   @media (max-width:1060px){.grid-cover{grid-template-columns:repeat(3,1fr)}}
   @media (max-width:860px){
     nav .links a:not(.btn){display:none}
-    .hero .wrap{grid-template-columns:1fr;padding-top:40px;padding-bottom:40px;min-height:0}
+    .hero .wrap{grid-template-columns:1fr;padding-top:0;padding-bottom:8px;min-height:0}
     .hero-img{display:none}
     .callout{flex-direction:column;align-items:flex-start}
     .three,.two,.host{grid-template-columns:1fr}
@@ -189,9 +189,8 @@
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <h1><img src="logo-ceo.png" alt="CEO of Everything" style="width:min(420px,80vw);height:auto;display:block"></h1>
       <p class="tag">Every hat. Every call.</p>
-      <p class="lead">You run everything. You shouldn't have to do it alone.</p>
+      <h1>You run everything. You shouldn't have to do it alone.</h1>
       <p class="sub">For SMB owners, by owners. Real answers, all in one place.<br>Hosted by Humera Malik.</p>
       <div class="ctas">
         <a class="btn" href="https://tally.so/r/xVd889" target="_blank" rel="noopener">Apply to be a guest</a>
