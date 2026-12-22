@@ -9,7 +9,8 @@
 <meta property="og:description" content="SMBs run about half of the North American economy and get almost none of the airtime. CEO of Everything gives them a platform.">
 <meta property="og:image" content="https://ceoofeverything.media/og-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg">
+<link rel="icon" type="image/png" href="favicon-64.png">
+<link rel="apple-touch-icon" href="logo-mark.png">
 <link rel="canonical" href="https://ceoofeverything.media/">
 <meta property="og:url" content="https://ceoofeverything.media/">
 <meta property="og:type" content="website">
@@ -22,7 +23,7 @@
       "@id": "https://ceoofeverything.media/#org",
       "name": "CEO of Everything",
       "url": "https://ceoofeverything.media/",
-      "logo": "https://ceoofeverything.media/favicon.svg",
+      "logo": "https://ceoofeverything.media/logo-ceo.png",
       "slogan": "Every hat. Every call.",
       "description": "A platform for SMB owners, covering technology and AI, money and growth, marketing, people, and succession and exit.",
       "founder": {"@id": "https://ceoofeverything.media/#host"}
@@ -47,7 +48,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#1e2a35; --ink2:#2b3a47; --orange:#f28c28; --paper:#ffffff;
+    --ink:#0e1f3e; --ink2:#2b3a47; --orange:#ec6b11; --paper:#ffffff;
     --mist:#eef1f4; --text:#2a333c; --muted:#5d6873; --line:#dde2e7;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -78,6 +79,8 @@
   .hero h1{color:#fff;font-size:clamp(40px,6vw,64px);display:flex;align-items:center;gap:14px}
   .hero h1 svg{width:clamp(44px,6vw,64px);height:auto;flex:none}
   .tag{color:var(--orange);font-style:italic;font-size:22px;margin:10px 0 22px}
+  .hero .wrap>div:first-child{padding:44px 0}
+  .hero h1 img{margin-bottom:6px}
   .hero .lead{font:700 24px Arial,sans-serif;max-width:560px}
   .hero .sub{color:#c3cbd2;margin:12px 0 28px;max-width:540px}
   .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;padding-bottom:8px}
@@ -135,7 +138,7 @@
   .bul li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:8px;background:var(--orange)}
 
   /* apply */
-  .apply{position:relative;color:#fff;border-radius:8px;overflow:hidden;background:linear-gradient(90deg,rgba(30,42,53,.96) 40%,rgba(30,42,53,.55)),url(workshop.jpg) right center/cover}
+  .apply{position:relative;color:#fff;border-radius:8px;overflow:hidden;background:linear-gradient(90deg,rgba(14,31,62,.96) 40%,rgba(14,31,62,.55)),url(workshop.jpg) right center/cover}
   .apply .inner{padding:56px 40px;max-width:620px}
   .apply h2{color:#fff;font-size:34px;margin-bottom:12px}
   .apply p{color:#d0d7dd;margin-bottom:24px}
@@ -167,13 +170,10 @@
   Social handles:             search for  YOUTUBE_URL, LINKEDIN_URL, SUBSTACK_URL, PODCAST_URL
 =========================================== -->
 
-<svg width="0" height="0" style="position:absolute">
-  <symbol id="hat" viewBox="0 0 64 48"><path fill="#f28c28" d="M30 4h4a2 2 0 0 1 2 2v3.2C47 11.5 54 20 54 31v3h6a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h6v-3c0-11 7-19.5 18-21.8V6a2 2 0 0 1 2-2Zm-8 9.6C16.6 16.6 14 22.8 14 31v3h8Zm20 0V34h8v-3c0-8.2-2.6-14.4-8-17.4ZM28 12v22h8V12Z"/></symbol>
-</svg>
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><svg><use href="#hat"/></svg>CEO of Everything</a>
+    <a class="brand" href="#top"><img src="logo-ceo.png" alt="CEO of Everything" style="height:34px;width:auto;display:block"></a>
     <div class="links">
       <a href="#why">Why</a>
       <a href="#host">Host</a>
@@ -187,7 +187,7 @@
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <h1><svg><use href="#hat"/></svg>CEO of Everything</h1>
+      <h1><img src="logo-ceo.png" alt="CEO of Everything" style="width:min(420px,80vw);height:auto;display:block"></h1>
       <p class="tag">Every hat. Every call.</p>
       <p class="lead">You run everything. You shouldn't have to do it alone.</p>
       <p class="sub">For SMB owners, by owners. Real answers, all in one place.<br>Hosted by Humera Malik.</p>
@@ -206,7 +206,7 @@
     <div class="callout">
       <h2>SMBs run about half of the North American economy and get almost none of the airtime.</h2>
       <div class="donut">
-        <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" fill="none" stroke="#dde2e7" stroke-width="4"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="#f28c28" stroke-width="4" stroke-dasharray="50 50" transform="rotate(-90 18 18)"/><text x="18" y="21" text-anchor="middle" font-size="8" font-weight="700" fill="#1e2a35" font-family="Arial">~50%</text></svg>
+        <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.9" fill="none" stroke="#dde2e7" stroke-width="4"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="#ec6b11" stroke-width="4" stroke-dasharray="50 50" transform="rotate(-90 18 18)"/><text x="18" y="21" text-anchor="middle" font-size="8" font-weight="700" fill="#0e1f3e" font-family="Arial">~50%</text></svg>
         of the economy
       </div>
     </div>
